@@ -1,0 +1,67 @@
+{
+  "sample_id": "sample_000007__positive__000026_000046",
+  "source_id": "sample_000007",
+  "split": "train",
+  "class": "positive",
+  "target": 1,
+  "target_definition": "collision_episode_in_sequence",
+  "window_frames": 20,
+  "window_seconds_nominal": 2.0,
+  "event_start_frame": "144979",
+  "event_end_frame": "144979",
+  "metadata": {
+    "seed": 70043,
+    "scenario": "head_on",
+    "target_kind": "car",
+    "ego": "vehicle.tesla.model3",
+    "target": "vehicle.ue4.ford.mustang",
+    "target_id": 63,
+    "road_id": 10,
+    "lane_id": -2,
+    "start_xyz_m": [
+      51.809814453125,
+      -67.91813659667969,
+      0.25
+    ],
+    "target_start_xyz_m": [
+      1.714708685874939,
+      -68.30646514892578,
+      0.25
+    ],
+    "initial_yaw_deg": [
+      179.97657775878906,
+      359.9765625
+    ],
+    "initial_speeds_mps": [
+      7.67043987984583,
+      6.897021317912378
+    ],
+    "camera_z_m": 1.6429999589920044,
+    "events": [
+      {
+        "frame": 144979,
+        "sim_time_s": 165.92820080043748,
+        "other_id": 63,
+        "other_type": "vehicle.ue4.ford.mustang",
+        "impulse_ns": 12792.3076171875
+      }
+    ],
+    "camera": {
+      "width": 640,
+      "height": 360,
+      "fov_deg": 90,
+      "pitch_deg": -5,
+      "x_m": 0.25
+    },
+    "impact_latitude_deg": 0.0006139088834712802,
+    "impact_longitude_deg": 0.00024395849360531657,
+    "sample_id": 7,
+    "duration": 6,
+    "batch_seed": 42,
+    "requested_map": null,
+    "town": "Town10HD_Opt",
+    "attempt": 1,
+    "hz": 10,
+    "server_version": "1.0"
+  }
+}
